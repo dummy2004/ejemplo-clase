@@ -1,6 +1,6 @@
 import logo from './logo.svg';
 import './App.css';
-
+ import data from './data.json';
 function App() {
   return (
     <div className="App">
@@ -9,14 +9,9 @@ function App() {
         <p>
           Edit <code>src/App.js</code> and save to reload.
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+         {data.map(item => (
+  <div key={item.id}>{item.nombre}</div>
+ ))}
       </header>
     </div>
   );
